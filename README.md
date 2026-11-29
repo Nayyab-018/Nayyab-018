@@ -18,10 +18,10 @@ Focused on bridging physical hardware constraints with machine learning, interpr
   * *Tech Stack:* `C++ (Arduino)`, `Python`, `scikit-learn`, `NumPy`, `Pandas`, `Streamlit`
   * *Links:* [**Source Code**](https://github.com/Nayyab-018/AI-Smart-BMS-Charging-Predictor) | [**Live App**](https://nayyab-018appio-zcbfof4ykq3fiwksgczbc3.streamlit.app/)
 
-* **3. Real-Time AI Phishing URL Threat Detector**
-  * *Methodology:* Domain entropy, special-character ratio, and structural URL heuristic extraction feeding a sub-second Random Forest threat classifier.
-  * *Tech Stack:* `Python`, `scikit-learn`, `Pandas`, `Streamlit`
-  * *Links:* [**Live Phishing Detector App**](https://ai-phishing-detector-zmzzh98wj52ty3x2cnhlyy.streamlit.app/) | [**GitHub Repository**](https://github.com/Nayyab-018/AI-Phishing-Detector)
+- **3. Edge-AI Smart Solar Microgrid & Autonomous Load Balancer**
+  - *Methodology:* Hardware-in-the-loop (HIL) cyber-physical system combining ATmega328P C++ priority load-shedding firmware with a Random Forest grid-state classifier, Arrhenius battery degradation regressor, and constrained greedy power scheduler.
+  - *Tech Stack:* C++ (Arduino/Wokwi), Python, scikit-learn, NumPy, Pandas, Matplotlib, Streamlit
+  - *Links:* **[Source Code & Notebook](https://github.com/Nayyab-018/edge-ai-smart-microgrid)** | **[Live Circuit Simulation](https://wokwi.com/projects/481758745417832449)**  | **[Live AI Dashboard](https://edge-ai-smart-solar-microgrid-autonomous-load-balancer-bewrkr6.streamlit.app/)**
 
 * **4. Deep Learning Image Classifier (PyTorch CNN)**
   * *Methodology:* Custom CNN built in PyTorch (Conv2d blocks, ReLU, MaxPool2d, Dropout) evaluated on the Fashion-MNIST dataset using Adam and Cross-Entropy Loss.
@@ -33,10 +33,10 @@ Focused on bridging physical hardware constraints with machine learning, interpr
   * *Tech Stack:* `Python`, Asymptotic Complexity Analysis, Number Theory & Combinatorics
   * *Links:* [**Source Code & Mathematical Proofs**](https://github.com/Nayyab-018/Project-Euler-Mathematical-Programming)
 
-- **6. Edge-AI Smart Solar Microgrid & Autonomous Load Balancer**
-  - *Methodology:* Hardware-in-the-loop (HIL) cyber-physical system combining ATmega328P C++ priority load-shedding firmware with a Random Forest grid-state classifier, Arrhenius battery degradation regressor, and constrained greedy power scheduler.
-  - *Tech Stack:* C++ (Arduino/Wokwi), Python, scikit-learn, NumPy, Pandas, Matplotlib, Streamlit
-  - *Links:* **[Source Code & Notebook](https://github.com/Nayyab-018/edge-ai-smart-microgrid)** | **[Live Circuit Simulation](https://wokwi.com/projects/481758745417832449)**  | **[Live AI Dashboard](https://edge-ai-smart-solar-microgrid-autonomous-load-balancer-bewrkr6.streamlit.app/)**
+* **6. Real-Time AI Phishing URL Threat Detector**
+  * *Methodology:* Domain entropy, special-character ratio, and structural URL heuristic extraction feeding a sub-second Random Forest threat classifier.
+  * *Tech Stack:* `Python`, `scikit-learn`, `Pandas`, `Streamlit`
+  * *Links:* [**Live Phishing Detector App**](https://ai-phishing-detector-zmzzh98wj52ty3x2cnhlyy.streamlit.app/) | [**GitHub Repository**](https://github.com/Nayyab-018/AI-Phishing-Detector)
 
 ---
 
