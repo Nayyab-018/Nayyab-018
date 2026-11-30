@@ -8,7 +8,7 @@ Focused on bridging physical hardware constraints with machine learning, interpr
 ---
 
 ### 🔬 Selected Research & Engineering Projects
-*  1. 🔬 [Edge-WaferNet: Real-Time Edge-AI Semiconductor Wafer Defect Detector](https://github.com/Nayyab-018/Edge-WaferNet)
+* **1. 🔬 [Edge-WaferNet: Real-Time Edge-AI Semiconductor Wafer Defect Detector](https://github.com/Nayyab-018/Edge-WaferNet)
 * **Live Interactive App:** [Launch Fab Yield Inspection Dashboard](https://edge-wafernet-6vxer4lhdgelztcp2hcpcl.streamlit.app/)
 * **Tech Stack:** `PyTorch` • `ONNX Runtime` • `C++` • `Grad-CAM` • `Streamlit`
 * **Engineering Impact:** Built an ultra-compact Depthwise-Separable CNN (**13,769 parameters | 34.03 KB**) trained on **29,519 balanced 64×64 silicon wafer maps** (WM-811K dataset) across 9 fabrication defect classes. Exported to ONNX with standalone C++ benchmarking achieving **0.0395 ms/wafer (25,296 wafers/sec)** and Grad-CAM spatial defect localization.
