@@ -1,0 +1,43 @@
+name: Keep Streamlit Apps Awake
+
+on:
+  schedule:
+    # Runs every 12 hours (at 00:00 and 12:00 UTC)
+    - cron: '0 */12 * * *'
+  workflow_dispatch: # Allows manual trigger anytime
+
+jobs:
+  wake-apps:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install Playwright Chromium
+        run: |
+          pip install playwright
+          playwright install chromium
+
+      - name: Visit Streamlit Apps
+        run: |
+          python -c "
+          from playwright.sync_api import sync_playwright
+          urls = [
+              'https://ai-phishing-detector-zmzzh98wj52ty3x2cnhlyy.streamlit.app/',
+              'https://ai-smart-bms-charging-predictor-ixudssaqt27j42yvsxsudw.streamlit.app/',
+              'https://edge-ai-smart-solar-microgrid-autonomous-load-balancer-bewrkr6.streamlit.app/',
+              'https://edge-wafernet-6vxer4lhdgelztcp2hcpcl.streamlit.app/',
+              'https://k-edgeassist-bfknsapfxtdi5jef9qbjxi.streamlit.app/',
+              'https://nayyab-018appio-zcbfof4ykq3fiwksgczbc3.streamlit.app/'
+          ]
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page()
+              for url in urls:
+                  print('Waking:', url)
+                  page.goto(url, timeout=60000)
+                  page.wait_for_timeout(15000)
+                  # Click 'Yes, get this app back up!' button if sleeping
+                  btn = page.locator('button:has-text(\"Yes, get this app back up\")')
+                  if btn.count() > 0:
+                      btn.click()
+                      page.wait_for_timeout(20000)
+              browser.close()
+          "
