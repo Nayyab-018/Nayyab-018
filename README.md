@@ -9,7 +9,7 @@ Focused on bridging physical hardware constraints with machine learning, interpr
 
 ### 🔬 Selected Research & Engineering Projects
 
-- ** 0. 🌡️ EdgeThermal-SoC: Predictive TinyML & Verilog RTL Thermal-Power DVFS Controller
+- **0. 🌡️ EdgeThermal-SoC: Predictive TinyML & Verilog RTL Thermal-Power DVFS Controller
 - **Live Interactive Digital Twin:** [Launch Streamlit App](https://edgethermal-soc-kvje4f3etqmtfyq7lsv356.streamlit.app/) | **Source Code:** [GitHub Repo](https://github.com/Nayyab-018/EdgeThermal-SoC)
 - **Architecture:** 4-Zone Coupled RC Thermal Physics (`C++17`) + 2.59 KB TinyML Hotspot Predictor (`0.40 µs` inference, `0.73°C` MAE) + Synthesizable 100 MHz `Verilog-2001` RTL DVFS & JEDEC 2× DRAM Refresh Arbiter.
 - **Impact:** Eliminates 100% of >85°C thermal violations (`0 ms` vs `2,595 ms` reactive baseline) and prevents frame-rate oscillation in 3D-stacked DRAM & mobile SoCs.
